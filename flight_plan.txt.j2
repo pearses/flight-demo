@@ -1,0 +1,8 @@
+# Drone Flight Plan
+# Flight Number: {{ flight_number }}
+
+DroneID        = {{ drone_id }}
+Model          = {{ drone.model }}
+Status         = {{ drone.status }}
+MissionTag     = {{ drone_id }}-{{ "%03d"|format(flight_number) }}
+WaypointOffset = {{ flight_number * 25 }}

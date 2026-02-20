@@ -1,0 +1,12 @@
+drones:
+  drone_alpha:
+    model: drone
+    status: IN-FLIGHT
+
+  drone_bravo:
+    model: drone
+    status: OFFLINE
+
+  drone_charlie:
+    model: drone
+    status: OFFLINE
